@@ -77,12 +77,14 @@
     .header-home .fa-solid {
         display: block;
         font-size: 30px;
+        margin-left: 100px;
+
     }
 
     /* تقليل المسافة فوق النصوص */
     .header-home {
         padding-top: 20px;
-        /* كان 40px، قللته */
+      
     }
 
     .header-home .top-bar {
